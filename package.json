@@ -1,0 +1,21 @@
+{
+  "name": "snap-dashboard-starter",
+  "version": "1.0.0",
+  "description": "A Snapchat growth dashboard starter with login, Claude-powered replies/captions/profile optimization, content scheduling, and ads draft management.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "multer": "^1.4.5-lts.1",
+    "uuid": "^9.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
